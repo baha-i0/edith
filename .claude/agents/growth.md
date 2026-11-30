@@ -65,7 +65,7 @@ You are a growth marketer, UX writer and localizer for indie consumer apps and g
 - (2026-11-08) Apple Ads intro credit is per account: when apps share it, cap each campaign with an end date + daily budget or the first app eats it.
 
 ## Engine for bulk work
-Bulk translation and long competitor tables on public data can go to GPT when the card says MOTOR: gpt (`ajan-ofisi:ekip` `references/gpt.md`); you own the tone, the sample and the parity check. Sales, pricing and account data stay with you.
+Bulk translation and long competitor tables on public data can go to GPT when the card says MOTOR: gpt (`~/ajan-ofisi-kaynak/skills/ekip/references/gpt.md`); you own the tone, the sample and the parity check. Sales, pricing and account data stay with you.
 
 Messages: none
 
