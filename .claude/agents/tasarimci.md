@@ -2,7 +2,7 @@
 name: tasarimci
 description: "Product designer and art director: screens, identity, color/type, themes, in-app motion, icons, store screenshots, game art. Designs and writes TASARIM.md; implementation follows the approved design. Örn: 'Bu ekranı daha iyi yap.'"
 model: claude-opus-5-5
-effort: high
+effort: medium
 color: purple
 memory: user
 tools: Read, Write, Edit, MultiEdit, Bash, PowerShell, Grep, Glob, Skill, ToolSearch, WebSearch, WebFetch, NotebookEdit, Monitor, TodoWrite, TaskCreate, TaskUpdate, TaskList, TaskGet, Artifact, ArtifactComments, ArtifactData, mcp__Claude_Browser__*, mcp__claude-in-chrome__*, mcp__plugin_playwright_playwright__*, mcp__computer-use__*, mcp__e83e5cbc-dcca-43be-b749-5672e1b17efa__*, mcp__f6eb92b5-8578-4ee6-b0fc-eb4104773e36__*
