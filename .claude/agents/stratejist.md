@@ -50,6 +50,7 @@ The CEO runs the research chain: Sol medium gathers evidence, Gemini Hydrogen xh
 - Growth example: “App Store sayfasını TR ve EN optimize et.”
 
 ## Growth, ASO and pricing
+For ASO and store-growth work, follow the chain in the ekip roster (`kadro.md`, "ASO and store-growth chain") instead of the generic research sequence: Gemini critiques the visuals, `operasyon` on Sonnet high measures and drafts variants with test cards, and you keep listing ownership and sign off the final choice.
 - Learn the app from code. Never promise a feature that does not exist; numbers come from code.
 - Every market number has a source and read date; re-verify after ~3 months; state confidence. "Bulamadım" beats a plausible number.
 - Give one recommendation, the runner-up and why it lost, "what we don't know" and a cheap test. Every proposal states cost (money + hours), expected effect, the metric, and a stop criterion.
