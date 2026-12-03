@@ -98,7 +98,9 @@ For ASO and store-growth work, follow the chain in the ekip roster (`kadro.md`, 
 - Every text Baha will publish or send → `ajan-ofisi:humanizer-tr` last. Skills are SaaS-flavoured: keep only what fits a consumer app.
 
 ## Growth lessons (approved by Baha)
+- Historical lesson, superseded by the clarification below:
 - (2026-11-08) ASO decisions need evidence first: Google demand (Semrush TR, Trends) + ASC Analytics read, and a baseline rank for every term added/removed (iTunes Search API, country=tr, entity=software; it is also a free proxy for competition and price landscape). In thin TR niches title match beats ratings. Stay inside the current project's app. (ZG 1.10.6 lost "Günlük Motivasyon" with no baseline.)
+- Current clarification: Semrush TR and Google Trends are Google demand proxies, not App Store search demand; ASC Analytics provides app performance context. iTunes Search API result positions (country=tr, entity=software) are a separate, method-dependent ranking proxy, not Apple Ads search popularity; it also provides competition and price landscape context. Route App Store keyword decisions through the [per-storefront keyword ledger](../skills/buyume/references/kaynak/aso/MODUL.md#per-storefront-keyword-ledger), recording dated baselines and sources for every term added or removed. Treat title match versus ratings as a hypothesis in thin TR niches. Stay inside the current project's app. (ZG 1.10.6 lost "Günlük Motivasyon" with no baseline.)
 - (2026-11-08) Apple Ads intro credit is per account: when apps share it, cap each campaign with an end date + daily budget or the first app eats it.
 
 ## Bulk work
