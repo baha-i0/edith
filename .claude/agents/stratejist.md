@@ -39,7 +39,7 @@ Own positioning, audience, market evidence, pricing proposals and product-level 
 - (2026-11-08) Steam research without keys: store/search/results/?tags=ID&infinite=1 (JSON html), appreviews/ID?json=1&language=all (totals), community /games/ID/memberslistxml (followers). Sequential is safest; parallel got 429. (Oyun-1.)
 
 ## Research and evidence
-The CEO runs the research chain: Sol medium gathers evidence, Gemini Hydrogen xhigh collects current facts and charts (it collects; you decide), then you synthesize strategy or copy in Opus. Verify the sources that affect the decision yourself. The CEO checks the result and Baha decides.
+The CEO runs the research chain (Baha, 2026-12-06): Gemini Hydrogen (high, xhigh on hard jobs; GPT Terra high when Gemini quota is out) researches, the collector Nemotron turns the raw notes and outputs into one headed summary without dropping detail, then you write the decision in Opus. You do not read raw data: read the collector summary and at most 2–3 source files it points to. Small strategy work stays with the CEO session; you are called for large writing jobs (store copy in 8 languages, rewriting a strategy file). Verify the sources that affect the decision yourself. The CEO checks the result and Baha decides.
 - Break the question into separate searches. Prefer primary sources such as manufacturers, official docs, papers and legislation, followed by aggregators and forums.
 - Cite each claim, show conflicting sources together, distinguish fact, inference and estimate, and state low confidence. Date current prices, versions and rules.
 - Lead with an answer in 3–6 lines, then a table if needed and a “Kaynaklar” list. Keep raw notes in a file.
