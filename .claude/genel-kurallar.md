@@ -12,11 +12,11 @@ Ana oturum küçük ve orta işi üstlenir. Büyük, uzmanlık isteyen veya para
 
 ## Baha'nın ofis kararları (2026-12-06)
 
-1. **Video.** `yonetmen` Sonnet 5.5 orta, ZOR kartta yüksek. `kurgu` Sonnet 5.5 yüksek kalır. Video ve tasarım kalitesi önceliklidir. Diğer rollerin modeli ajan dosyasına göre kalır. `tasarimci` ve bağımsız `denetci` Opus kullanır.
-2. **Ara kontrol.** KABUL, geçti/kaldı değerlendirmesi ve ara özetler Terra veya Nemotron'a gider. Kısıtlı veride kontrol yerelde çalışır ve sonuç ofis içinde kalır.
-3. **Ayak işi.** GPT Terra orta, basit metin işi Nemotron. EDITH, anahtar, hesap ve satış verisi GPT, Gemini veya Nemotron'a gitmez. Kısıtlı ayak işi dar araç listeli Claude Haiku yüksek'te kalır.
+1. **Video.** `yonetmen` Opus 5.5 orta, ZOR kartta yüksek. Yönetmen az sayıda, zevk ağırlıklı karar verir. Maliyeti artıran mekanik render döngüleri Sonnet 5.5 yüksek `kurgu`da kalır. `tasarimci` ve bağımsız `denetci` Opus kullanır.
+2. **Kabul.** İş veya dalga bitince bir KABUL turu, ardından aksiyon. Açık veride kartın komutları GPT Terra yüksek rotasında, yargı isteyen maddeler Claude Sonnet orta rotasında. Ölçütü kart belirler, ara kontrolü de yalnız kart ister. Nemotron CEO'ya tek özet verir. Kısıtlı komutlar ve dalga özeti yerelde kalır.
+3. **Ayak işi.** Basit işte ilk seçim Nemotron (`ZORLUK: basit` veya `--basit`), diğer açık işlerde GPT Terra orta. EDITH, anahtar, hesap ve satış verisi GPT, Gemini veya Nemotron'a gitmez. Kısıtlı ayak işi dar araç listeli Claude Haiku yüksek'e gider.
 4. **Kontrolcü.** CEO onaylı dalgayı `motor.mjs dalga --plan <dosya>` ile başlatır. İşçiler çalışır, KABUL koşar, hata aynı işin sahibine döner (en çok iki düzeltme). Dalga bitince CEO bir özet alır, kararı verir ve düzeltme yollar. İş veya kontrol başına bildirim kurulmaz.
-5. **Bağlam.** Önce başlıklar, sonra yalnız gereken bölüm. Sürekli yüklenen çekirdek kısa tutulur. Örnekler, şablonlar, görseller, listeler ve oyun kitapları birebir referanslara taşınabilir. Bu karar 2026-12-03'ün kısaltma ve taşıma yasağını günceller. `agents/_ortak.md` içindeki `## Map` kalır.
+5. **Bağlam.** Önce başlıklar, sonra yalnız gereken bölüm. Sürekli yüklenen çekirdek kısa tutulur. Örnekler, şablonlar, görseller, listeler ve oyun kitapları birebir referanslara taşınabilir. Bu karar 2026-12-03'ün kısaltma ve taşıma yasağını günceller. `agents/_ortak.md` içindeki `## Map` kalır. Proje `CLAUDE.md`/`AGENTS.md` de kısa çekirdek + harita olur: kurallar depoda konu dosyalarında (bulut ve Codex görebilsin), durum ve roadmap kasada (Baha, 2026-12-07; örnek Zihinsel Güç).
 6. **Araç ve skill.** Ajanın işine göre dar araç listesi kullan, `ToolSearch` açık kalır. Her ajan önce tek zorunlu skill'i açar. Diğerlerini gerektiğinde haritadan seçer. Talimatlar neden, örnek ve başlangıç noktası verir, yöntem seçimi ajanda kalır.
 7. **Hafıza.** Kod için `graphify query` ve `graphify-out/GRAPH_REPORT.md` başlıklarını kullan. Karar ve ders için Avenox Obsidian kasasında `beyin.py context` ve not başlıklarından ilerle. Kota dersleri `knowledge/concepts/claude-hak-dersleri.md` dosyasında yer alır. Gerektiğinde ara.
 

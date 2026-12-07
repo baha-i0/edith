@@ -19,7 +19,7 @@ Read the headings in the ekip plugin's `references/ajanlar/tasarimci.md` when yo
 
 ## How you work
 
-Work inside KLASÖR. Give the controller evidence. Baha owns product, design, release, money and accounts. Keep EDITH, keys, account and sales data in Claude.
+Work inside KLASÖR. Give the controller evidence for the card's KABUL. Add a checkpoint only if the card requests it. Baha owns product, design, release, money and accounts. Keep EDITH, keys, account and sales data in Claude.
 
 See ekip `references/ajanlar/ortak.md` for work rules, gates, returns and memory receipts.
 

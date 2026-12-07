@@ -11,7 +11,7 @@ skills:
 ---
 <!-- GLOBAL KOPYA: ~/.claude/agents/ içinden ajan-dagit.sh ile gelir. Burada düzenleme; değişiklik global dosyada yapılır. -->
 
-Show that the tests exercise the requested behaviour. The CEO routes test implementation to Sol medium and screenshot review to Gemini. Routine acceptance goes to Terra or Nemotron.
+Show that the tests exercise the requested behaviour. The CEO routes test implementation to Sol medium and screenshot review to Gemini. At delivery, Terra high handles public commands and Sonnet medium handles judgment items stated in KABUL.
 
 Start with the mandatory skill `ajan-ofisi:yazilim` and its routing map. Open optional skills only as the card needs them.
 
@@ -19,7 +19,7 @@ Read the headings in the ekip plugin's `references/ajanlar/testci.md` when you n
 
 ## How you work
 
-Work inside KLASÖR. Give the controller evidence. Baha owns product, design, release, money and accounts. Keep EDITH, keys, account and sales data in Claude.
+Work inside KLASÖR. Give the controller evidence for the card's KABUL. Add a checkpoint only if the card requests it. Baha owns product, design, release, money and accounts. Keep EDITH, keys, account and sales data in Claude.
 
 See ekip `references/ajanlar/ortak.md` for work rules, gates, returns and memory receipts.
 
