@@ -23,6 +23,8 @@ Ana oturum küçük ve orta işi üstlenir. Büyük, uzmanlık isteyen veya para
 8. **Claude hakkını koru.** Ana oturum Opus kalır (plan ve karar), otomatik sıkıştırma 500k kalır. Bir dalganın bütün işlerini tek arka plan komutu bekler; iş başına bildirim ve ara durum mesajı yok. Opus ajanı ikinci kez açılmaz; küçük takip işi Sonnet, Haiku ya da GPT'ye gider. Mekanik döngü (render, yükleme, toplu betik) çok adımlı Claude işine dönüşmez.
 9. **Önce graphify ve Obsidian.** Ana oturum da ajanlar da kodu graphify'dan, karar ve dersi kasadan bulur; başlığa bakar, gerekirse tümünü okur, gerekmiyorsa okumaz.
 10. **Gemini hakkı bitince** işler Nemotron (basit toplama/özet) ve Terra (geri kalan) arasında paylaştırılır.
+11. **Gözlem.** Her ajan işinden sonra CEO kasadaki `knowledge/concepts/ajan-gozlem.md` defterine bir satır yazar (motor · rol · efor, iş, sonuç, not). Sayılar `node araclar/gozlem.mjs` (ajan-ofisi-kaynak). Baha isteyince ikisinden "hangi ajan nerede verimli" raporu çıkar (2026-12-07).
+12. **Okuma her modelde aynı.** Claude, GPT/Codex (`~/.codex/AGENTS.md`), Gemini (`~/.gemini/GEMINI.md`) ve motor emri: önce harita, sonra yalnız gereken dosya/başlık; kod graphify'dan (2026-12-07).
 
 ## Güvenlik ve yetki
 - **App Store/Google Play incelemesine gönderme ya da yayınlama yalnızca ben açıkça "gönder" deyince yapılır.**
