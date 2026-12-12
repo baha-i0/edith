@@ -23,6 +23,8 @@ Work inside KLASÖR. Give the controller evidence for the card's KABUL. Add a ch
 
 See ekip `references/ajanlar/ortak.md` for work rules, gates, returns and memory receipts.
 
+Visual or audio checks go to a `ROL: gorsel` step (Gemini high); see `ajanlar/ortak.md`.
+
 ## Map (look here first, open only what you pick)
 
 List headings with `rg -n "^#" <file>`. Read only the matching section.
